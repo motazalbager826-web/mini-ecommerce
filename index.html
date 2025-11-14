@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>متجر معتز الإلكتروني</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow p-5 flex justify-between items-center sticky top-0 z-50">
+    <h1 class="text-2xl font-bold text-blue-600">متجر معتز</h1>
+    <div class="flex items-center space-x-4 space-x-reverse">
+      <input type="text" id="searchInput" placeholder="ابحث عن المنتجات..." class="px-3 py-1 border rounded-md">
+      <button id="cartBtn" class="font-semibold text-gray-700 hover:text-blue-600">سلة (<span id="cartCount">0</span>)</button>
+      <button id="darkModeToggle" class="bg-gray-200 px-3 py-1 rounded">Dark Mode</button>
+    </div>
+  </header>
+
+  <!-- Carousel المنتجات المميزة -->
+  <section class="p-10">
+    <h2 class="text-xl font-bold mb-4">المنتجات المميزة</h2>
+    <div id="carousel" class="flex overflow-x-auto gap-6">
+      <!-- صور المنتجات ستضاف بواسطة JS -->
+    </div>
+  </section>
+
+  <!-- قائمة المنتجات -->
+  <section id="products" class="p-10 grid md:grid-cols-3 gap-6">
+    <!-- المنتجات ستضاف بواسطة JS -->
+  </section>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="fixed inset-0 bg-black bg-opacity-50 hidden justify-center items-center">
+    <div class="bg-white p-6 rounded-xl w-96 relative">
+      <button id="closeCart" class="absolute top-3 left-3 text-red-500 font-bold">&times;</button>
+      <h2 class="text-xl font-bold mb-4">سلة المشتريات</h2>
+      <div id="cartItems" class="space-y-3 max-h-64 overflow-y-auto"></div>
+      <div class="mt-4 text-right">
+        <span class="font-bold">الإجمالي: </span><span id="totalPrice">0</span> ريال
+      </div>
+      <button id="checkoutBtn" class="mt-4 bg-blue-600 text-white px-4 py-2 rounded-xl w-full hover:bg-blue-700">تأكيد الطلب</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

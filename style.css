@@ -1,0 +1,19 @@
+/* Dark Mode */
+.dark-mode {
+    background-color: #1f2937 !important;
+    color: #f3f4f6 !important;
+  }
+  
+  .dark-mode header {
+    background-color: #374151 !important;
+  }
+  
+  .product-card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+  }
+  
+  #carousel::-webkit-scrollbar {
+    display: none;
+  }
+  
